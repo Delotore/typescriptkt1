@@ -1,0 +1,16 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var visa_1 = require("./visa");
+var borderguard_1 = require("./borderguard");
+var visa1 = new visa_1.visa("Арстоцка", true, 2024);
+var visa2 = new visa_1.visa("Орбистан", true, 2020);
+var visa3 = new visa_1.visa("США", true, 2024);
+var visa4 = new visa_1.visa("Арстоцка", false, 2024);
+var guard1 = new borderguard_1.borderGuard(visa1);
+var guard2 = new borderguard_1.borderGuard(visa2);
+var guard3 = new borderguard_1.borderGuard(visa3);
+var guard4 = new borderguard_1.borderGuard(visa4);
+console.log("Visa1 - ".concat(guard1.CheckVisa()));
+console.log("Visa2 - ".concat(guard2.CheckVisa()));
+console.log("Visa3 - ".concat(guard3.CheckVisa()));
+console.log("Visa4 - ".concat(guard4.CheckVisa()));
